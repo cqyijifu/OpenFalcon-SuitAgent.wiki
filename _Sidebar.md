@@ -27,5 +27,6 @@
   - Tcp
   - Tomcat
   - Zookeeper
-  - mongodb
+  - Mongodb
+  - CpuLoadAvgByCpuCoreNum
 
