@@ -53,3 +53,7 @@
 
   无需配置地址，自动探测本机的`Docker`服务：若发现有命令`/usr/bin/docker`存在，就会启动`Docker`监控插件。并自动连接本机的`cAdvisor`服务或启动内置的`vAdvisor`服务
 
+- MongoDB监控
+
+  无需配置地址，自动探测本机的`mongodb`服务：若发现有命令`mongo`存在，就会启动监控插件。
+
