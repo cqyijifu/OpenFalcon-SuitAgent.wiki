@@ -10,6 +10,9 @@
 - [自定义插件开发](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/pluginDev)
 - [SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)
 - [SuitAgent mock 接口](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/mock)
+- 监控说明
+	- [JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/monitorExplain/jmx)
+	- [监控发现功能说明](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/monitorExplain/autoFinder)
 - 目前支持的监控服务
   - Docker（包括Docker内的应用存活情况监控）
   - ElasticSearch
