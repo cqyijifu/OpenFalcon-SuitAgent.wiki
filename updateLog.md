@@ -1,0 +1,90 @@
+### 升级日志（重要的）
+
+---
+
+2016年11月01日
+
+- 版本：6.5
+  - Java应用监控，添加非堆内存监控属性。
+    - `NonHeapMemoryUsedRatio`：非堆内存使用率。当未设置max时，它的上报值为`-1`。
+    - `NonHeapMemoryMax`：非堆内存的最大值。当未设置max时，将不会上报此值。
+    - `NonHeapMemoryFree`：非堆内存的剩余空间。当未设置max时，将不会上报此值。
+  - Java应用监控，Java8运行时添加`metaspace`内存监控
+    - `MetaspaceMemoryCommitted`：元空间内存已提交值
+    - `MetaspaceMemoryUsed`：元空间内存已使用值
+    - `MetaspaceMemoryUsedRatio`：元空间内存使用率。当未设置max时，它的上报值为`-1`。
+    - `MetaspaceMemoryMax`：元空间内存的最大值。当未设置max时，将不会上报此值。
+    - `MetaspaceMemoryFree`：元空间内存的剩余空间。当未设置max时，将不会上报此值。
+
+---
+
+2016年10月26日
+
+- 版本：
+  - 添加`mongodb`数据库的监控
+
+---
+
+2016年10月25日
+
+- 版本：5.0
+  - `JMX`监控，去除`allUnVariability`监控项
+  - `JMX`监控，修复java应用未启动时上报不准确的bug
+
+---
+
+2016年10月24日
+
+- 版本：4.2
+  - Web API 添加查看Version：`http://ip:port/version`
+
+---
+
+**2016年10月14日**
+
+- 版本：4.0
+  - Tcp、Ping、Http监控，添加支持自定义tag配置，具体参见各个插件的配置文件注释说明
+
+---
+
+**2016年10月13日**
+
+- 版本：3.0
+  - ​    添加 1，5，15分钟的系统负载 除 CPU 核数 的 监控值的插件（CpuLoadAvgByCpuCoreNumPlugin），只支持Linux系统。
+
+---
+
+**2016年10月12日**
+
+- `SuitAgent`添加在线升级功能（也支持未在互联网环境的局域网升级）。从此以后，`SuitAgent`升级，只需要一条命令`./bin/agent.sh update`就可以升级啦。更新从此不再是麻烦事，一切升级操作，程序帮你自动搞定。如果是互联网环境，直接命令就可以升级，如果`SuitAgent`未联网，可参考`conf/agent.properties`配置文件中，关于自定义配置升级地址的说明（未联网升级可利用我开发的小工具方便升级：[SuitAgent-UpdateTool](https://github.com/cqyijifu/SuitAgent-UpdateToole)）。
+
+---
+
+**2016年09月26日**
+
+- SuitAgent：
+  - 添加最大线程数配置(`agent.properties`)
+
+---
+
+**BY：2016年09月23日**
+
+- 交换机监控：
+  - 交换机监控添加接口采集配置，防止出现因接口采集数据量过大出现的采集时间过长，导致数据上报问题
+    - 接口数据上报类型改为COUNTER	
+    - 优化交换机采集的配置格式
+    - 优化SNMP采集性能
+
+---
+
+**BY：2016年09月19日**
+
+- Oracle监控：改进优化Oracle的表空间统计
+- Docker监控：
+    - 优化自动发现`Docker`服务逻辑
+    - 只支持本机`Docker`服务监控，配置文件无须配置地址
+    - 摒弃`Remote API`的方式，采用`cAdvisor` + `docker command`方式，资源占用率更小，更加稳定。（只支持Linux系统，配置`cAdvisor`启动的监听端口在`dockerPlugin.properties`）
+    - 自动探测监控本机的`cAdvisor`服务（`cAdvisor`以`Docker`容器的方式启动，[详情点击](https://github.com/google/cadvisor)），若本机已启动`cAdvisor`服务，则直接连接已启动的`cAdvisor`服务，否则会启动内置的`cAdvisor`服务
+    - 不再要求被监控的`Docker`开启`Remote API`功能
+- 其他细节优化
+
