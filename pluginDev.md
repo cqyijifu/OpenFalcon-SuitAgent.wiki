@@ -11,3 +11,5 @@
 在包`com.yiji.falcon.agent.plugins.plugin`下建立自己的插件目录，将插件类放在该目录中，
 然后根据规则，在`src/main/resources_ext/conf/plugin/`目录下建立自己的插件配置文件即可。
 
+可以参考[这篇文档](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/插件开发指南.md)进行插件开发
+
