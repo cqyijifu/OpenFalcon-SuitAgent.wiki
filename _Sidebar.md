@@ -14,7 +14,7 @@
   - [JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/jmx)
   - [监控发现功能说明](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/autoFinder)
 - 目前支持的监控服务
-  - Docker（包括Docker内的应用存活情况监控）
+  - [Docker（包括Docker内的应用存活情况监控）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_docker)
   - ElasticSearch
   - Http
   - Logstash
