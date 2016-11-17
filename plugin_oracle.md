@@ -31,4 +31,4 @@
   - ts.used
   - ts.used.percent
   - ts.used.real.percent
-- 配置文件`oraclePluginMetricsConf.properties`所配置的自定义的sql监控
+- 配置文件[oraclePluginMetricsConf.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePluginMetricsConf.properties)所配置的自定义的sql监控
