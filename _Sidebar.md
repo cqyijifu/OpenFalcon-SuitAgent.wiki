@@ -23,7 +23,7 @@
   - Ntp
   - Oracle
   - Ping
-  - Standalone Jar（Java通过java -jar xxx.jar运行的服务）
+  - [Standalone Jar（Java通过java -jar xxx.jar运行的服务）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_standaloneJar)
   - Tcp
   - [Tomcat](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_tomcat)
   - [Zookeeper](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_zookeeper)

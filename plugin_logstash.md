@@ -6,8 +6,6 @@
 
 ### 配置说明
 
-该插件有两个配置文件：
-
 - `conf/plugin/logstashPlugin.properties`
   - 支持JMX的自定义属性监控，如何配置可参考[conf/plugin/tomcatPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/tomcatPlugin.properties)。注意：自定义的监控属性，要配置`basePropertiesKey`
   - step：采集周期，单位秒
