@@ -26,7 +26,7 @@
   - Standalone Jar（Java通过java -jar xxx.jar运行的服务）
   - Tcp
   - [Tomcat](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_tomcat)
-  - Zookeeper
+  - [Zookeeper](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_zookeeper)
   - Mongodb
   - CpuLoadAvgByCpuCoreNum
 
