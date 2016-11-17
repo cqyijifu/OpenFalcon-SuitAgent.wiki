@@ -17,7 +17,7 @@
   - [Docker（包括Docker内的应用存活情况监控）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_docker)
   - [ElasticSearch](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_elasticSearch)
   - Http
-  - Logstash
+  - [Logstash](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_logstash)
   - Mysql
   - 交换机
   - Ntp
@@ -29,5 +29,4 @@
   - Zookeeper
   - Mongodb
   - CpuLoadAvgByCpuCoreNum
-
 
