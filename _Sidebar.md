@@ -21,7 +21,7 @@
   - [Mysql](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_mysql)
   - [交换机](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
   - Ntp
-  - Oracle
+  - [Oracle](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
   - Ping
   - [Standalone Jar（Java通过java -jar xxx.jar运行的服务）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_standaloneJar)
   - Tcp
