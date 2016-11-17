@@ -1,5 +1,26 @@
 # JMX监控服务说明
 
+## JMX监控连接说明
+
+`SuitAgent`支持两种JMX连接方式：
+
+- 方式一：本地连接。无需目标Java应用任何的JMX配置，直接对VM进行本地JMX连接
+
+- 方式二：JMX Remote连接。需要目标Java应用在启动时，配置如下的JMX Remote连接信息
+
+  ```properties
+  -Dcom.sun.management.jmxremote 
+  -Dcom.sun.management.jmxremote.port=4444 
+  -Dcom.sun.management.jmxremote.ssl=false 
+  -Dcom.sun.management.jmxremote.authenticate=false 
+  ```
+
+  **注意：**
+
+`SuitAgent`默认使用JMX Remote方式进行Java的JMX连接。若配置`conf/agent.properties`文件中的`agent.jmx.localConnectSupport`为`true`。则开启本地连接，此时当Agent在连接JVM时,会首选attach本地的VirtualMachine,获取localConnectorAddress。此时目标Java应用不开启JVMRemote功能,也能够连接。但是需要注意的是，在测试中，发现在某些系统中(比如CentOS)，开启本地连接(设置为true)，会导致目标应用打印堆栈日，,导致目标应用的日志文件过于庞大。故设置此项为true时,请观察目标应用是否会打印堆栈日志，以避免日志文件过大，占用磁盘空间。
+
+
+
 ## JMX监控的属性，由以下三部分组成
 
 - SuitAgent内置的JMX监控属性（每个监控的Java应用都会有的监控属性）
