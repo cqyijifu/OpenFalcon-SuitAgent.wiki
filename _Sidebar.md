@@ -10,7 +10,7 @@
 - [自定义插件开发](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/pluginDev)
 - [SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)
 - [SuitAgent mock 接口](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/mock)
-- 监控说明
+- [监控说明](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/monitor)
   - [JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/jmx)
   - [监控发现功能说明](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/autoFinder)
 - 目前支持的监控服务
