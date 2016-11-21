@@ -28,5 +28,5 @@
   - [Tomcat](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_tomcat)
   - [Zookeeper](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_zookeeper)
   - Mongodb
-  - CpuLoadAvgByCpuCoreNum
+  - [CpuLoadAvgByCpuCoreNum](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_loadAvg)
 
