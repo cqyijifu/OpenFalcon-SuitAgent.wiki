@@ -4,7 +4,7 @@
 
 `SuitAgent`支持两种JMX连接方式：
 
-- 方式一：本地连接。无需目标Java应用任何的JMX配置，直接对VM进行本地JMX连接
+- 方式一：本地连接。无需目标Java应用任何的JMX配置，直接对VM进行本地JMX连接。需要目标应用和SuitAgent用相同的linux用户启动。
 
 - 方式二：JMX Remote连接。需要目标Java应用在启动时，配置如下的JMX Remote连接信息
 
