@@ -19,7 +19,7 @@
   - [Http](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_http)
   - [Logstash](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_logstash)
   - [Mysql](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_mysql)
-  - [交换机](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
+  - [交换机](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_switch)
   - [Ntp](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_ntp)
   - [Oracle](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
   - [Ping](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_ping)
