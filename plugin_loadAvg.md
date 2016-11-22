@@ -8,7 +8,7 @@
 
 - 配置文件位置：conf/plugin/cpuLoadAvgByCpuCoreNumPlugin.properties
 - 配置说明：
-  - step：采集周期，单位秒
+  - step：采集周期，单位秒。【不支持动态配置生效】
 
 ### 监控采集说明
 

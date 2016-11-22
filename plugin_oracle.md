@@ -11,17 +11,17 @@
 该插件有三个关联的配置文件：
 
 - `conf/plugin/oraclePlugin.properties`
-  - step：采集周期，单位秒
-  - pluginActivateType：插件的启动类型。有三个值可选：
+  - step：采集周期，单位秒。【不支持动态配置生效】
+  - pluginActivateType：插件的启动类型。有三个值可选：【不支持动态配置生效】
     - `DISABLED`：插件关闭
     - `FORCE`：强制启动。若服务不存在，则直接上报该服务不可用。
     - `AUTO`：自动发现启动。若服务存在则自动启动插件，若不存在，则不启动插件。
 
 
 - `conf/authorization.properties`
-  - 连接Oracle服务配置信息的配置文件
+  - 连接Oracle服务配置信息的配置文件【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)】
 - `conf/plugin/oraclePluginMetricsConf.properties`
-  - 自定义的监控sql查询语句
+  - 自定义的监控sql查询语句。【支持动态配置生效】
 
 ### 监控采集说明
 

@@ -14,8 +14,8 @@
 
 - 配置文件位置：conf/plugin/dockerPlugin.properties
 - 配置项
-  - step：采集周期，单位秒
-  - cadvisor.port：若本机无`cAdvisor`服务时，启动内置的`cAdvisor`服务时的http端口号
+  - step：采集周期，单位秒。【不支持动态配置生效】
+  - cadvisor.port：若本机无`cAdvisor`服务时，启动内置的`cAdvisor`服务时的http端口号。【不支持动态配置生效】
 
 ### 监控采集说明
 

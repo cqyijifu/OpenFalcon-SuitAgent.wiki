@@ -16,17 +16,17 @@
 - 目前支持的监控服务
   - [Docker（包括Docker内的应用存活情况监控）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_docker)
   - [ElasticSearch](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_elasticSearch)
-  - Http
+  - [Http](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_http)
   - [Logstash](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_logstash)
   - [Mysql](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_mysql)
   - [交换机](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
-  - Ntp
+  - [Ntp](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_ntp)
   - [Oracle](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_oracle)
-  - Ping
+  - [Ping](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_ping)
   - [Standalone Jar（Java通过java -jar xxx.jar运行的服务）](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_standaloneJar)
-  - Tcp
+  - [Tcp](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_tcp)
   - [Tomcat](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_tomcat)
   - [Zookeeper](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_zookeeper)
-  - Mongodb
+  - [Mongodb](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_mongodb)
   - [CpuLoadAvgByCpuCoreNum](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_loadAvg)
 
