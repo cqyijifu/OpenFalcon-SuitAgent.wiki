@@ -6,6 +6,7 @@
 
 - 版本：8.2：
   - 修复tomcat监控，当tomcat不可用时，若本机有多个tomcat服务，缓存的tag（agentSignName）未区分不同的tomcat，导致tag值上报发生混乱的bug
+  - 修复若tomcat服务器运行了springMVC的应用，扫描某些ObjectName可能会导致tomcat中的应用启动失败的问题
 
 ---
 
