@@ -19,3 +19,8 @@
 ### 监控采集说明
 
 - 参见[JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
+
+> 注意：
+>
+> 实践中发现，若`Tomcat`服务器中，有运行`SpringMVC`的应用，若通过`JMX`采集某些`ObjectName`中带有`j2eeType=Servlet`标识的值时，会导致应用启动失败（当`Spring Bean`正在加载时）。所以，`SuitAgent`在`Tomcat JMX`采集时，会过滤掉所有带`j2eeType=Servlet`标识的`ObjectName`。所以在配置文件中配置的`ObjectName`有`j2eeType=Servlet`标识时，是不会被采集的。
+
