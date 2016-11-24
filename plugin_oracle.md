@@ -23,6 +23,18 @@
 - `conf/plugin/oraclePluginMetricsConf.properties`
   - 自定义的监控sql查询语句。【支持动态配置生效】
 
+    ```properties
+    # Oracle 插件授权配置
+    # 配置格式为:多个值用^隔开
+    # url={url},user={user},pswd={pswd}^url={url},user={user},pswd={pswd}
+    # 例如
+    #
+    # Oracle.jdbc.auth = url=jdbc:oracle:thin:@127.0.0.1:1521:orcl,user=sys as sysdba,pswd=oracle
+    #
+    ```
+
+    ​
+
 ### 监控采集说明
 
 - 插件内置的每个表空间的数据监控

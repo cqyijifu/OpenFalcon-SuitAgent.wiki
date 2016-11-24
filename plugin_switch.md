@@ -33,29 +33,65 @@
 - `conf/authorization.properties`
   - 连接`SNMP`服务配置信息的配置文件【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)】
 
+    ```properties
+    # 网络设备(NetDevicePlugin)的授权配置
+    # 授权地址格式:
+    # snmpv3://protocol:address:port:username:authType:authPswd:privType:privPswd:endPoint:ifMetrics
+    # 说明:
+    # protocol 	: 网络协议 如udp、tcp
+    # address 	: 网络设备的IP地址
+    # port 		: 网络设备的连接端口号
+    # username 	: 用户名
+    # authType 	: 认证算法,如 none,MD5,SHA
+    # authPswd 	: 认证密码
+    # privType 	: 加密算法,如 none,DES,3DES,AES128,AES,AES192,AES256
+    # privPswd 	: 加密密码
+    # endPoint  : (option)配置的endPoint名称,若不配置则使用Agent配置的endPoint
+    # ifMetrics : (option)允许采集的接口数据的接口名称，多个接口名称用 & 符号进行分隔。注：配置此项，请务必也要配置endPoint配置
+    #
+    # ifMetrics 配置说明 ：
+    # 配置在 plugin/switchPlugin.properties 中配置的接口采集项的基础上需要采集的指定接口名称的数据，若不配置，则不会采集接口数据
+    # 配置的接口名称可使用 snmpwalk 工具在 1.3.6.1.2.1.31.1.1.1.1 位置上进行walk查看
+    #
+    #
+    #
+    # 若配置多个授权地址(用英文逗号隔开或使用相同的前缀switch.url进行配置添加),将会进行多个设备的监控(修改后无需重启，将在下一次服务扫描生效)
+    # 例如
+    #
+    # switch.url = snmpv3://udp:127.0.0.1:161:<username>:MD5:<authPswd>:DES:<privPswd>:mySwitch,snmpv3://udp:127.0.0.1:161:<username>:MD5:<authPswd>:DES:<privPswd>:mySwitch2
+    # switch.url.2 = snmpv3://udp:127.0.0.1:161:<username>:MD5:<authPswd>:DES:<privPswd>:mySwitch3:GigabitEthernet1/0/1&Bridge-Aggregation1
+    #
+    ```
+
+    ​
+
 ### 监控采集说明
+
+- `SuitAgent` `8.5`版本后的`agentSignName` `Tag`说明
+  - 该版本及以后版本，已去掉原有的`agentSignName` `Tag`值的上报，请在`conf/authorization.properties`配置文件中配置每一个设备的`endpoint`名称来进行设备识别。
+
 
 - 公共的metrics列表	
 
-	- if.HCInBroadcastPkts
-	- if.HCInMulticastPkts
-	- if.HCInOctets
-	- if.HCInUcastPkts
-	- if.HCOutBroadcastPkts
-	- if.HCOutMulticastPkts
-	- if.getIfHCOutUcastPkts
-	- if.HCOutOctets
-	- if.OperStatus : (接口状态，1 up, 2 down, 3 testing, 4 unknown, 5 dormant, 6 notPresent, 7 lowerLayerDown)
+  - if.HCInBroadcastPkts
+  - if.HCInMulticastPkts
+  - if.HCInOctets
+  - if.HCInUcastPkts
+  - if.HCOutBroadcastPkts
+  - if.HCOutMulticastPkts
+  - if.getIfHCOutUcastPkts
+  - if.HCOutOctets
+  - if.OperStatus : (接口状态，1 up, 2 down, 3 testing, 4 unknown, 5 dormant, 6 notPresent, 7 lowerLayerDown)
 
 - `ping` Metrics：
 
-	- pingAvgTime : Ping延时（正常返回延时，超时返回 -1）
+  - pingAvgTime : Ping延时（正常返回延时，超时返回 -1）
 
-- 采集的私有metric列表	
+  - 采集的私有metric列表
 
-	- 公共的接口 metrics数据
-	- CPU利用率
-	- 内存利用率
+  - 公共的接口 metrics数据
+  - CPU利用率
+  - 内存利用率
 
 - 内存和CPU的目前测试的支持设备
 

@@ -18,4 +18,16 @@
 - `conf/authorization.properties`
   - 连接mysql服务配置信息的配置文件。【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)】
 
+    ```properties
+    # Mysql 插件授权配置
+    # 配置格式为:多个值用^隔开
+    # url={url},user={user},pswd={pswd}^url={url},user={user},pswd={pswd}
+    # 例如
+    #
+    # Mysql.jdbc.auth = url=jdbc:mysql://127.0.0.1:3306,user=xxx,pswd=xxx^url=jdbc:mysql://127.0.0.1:3306,user=xxx,pswd=xxx
+    #
+    ```
+
+    ​
+
 
