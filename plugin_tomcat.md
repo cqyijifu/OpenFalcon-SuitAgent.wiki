@@ -22,5 +22,7 @@
 
 > 注意：
 >
-> 实践中发现，若`Tomcat`服务器中，有运行`SpringMVC`的应用，若通过`JMX`采集某些`ObjectName`中带有`j2eeType=Servlet`标识的值时，会导致应用启动失败（当`Spring Bean`正在加载时）。所以，`SuitAgent`在`Tomcat JMX`采集时，会过滤掉所有带`j2eeType=Servlet`标识的`ObjectName`。所以在配置文件中配置的`ObjectName`有`j2eeType=Servlet`标识时，是不会被采集的。
+> 1、实践中发现，若`Tomcat`服务器中，有运行`SpringMVC`的应用，若通过`JMX`采集某些`ObjectName`中带有`j2eeType=Servlet`标识的值时，会导致应用启动失败（当`Spring Bean`正在加载时）。所以，`SuitAgent`在`Tomcat JMX`采集时，会过滤掉所有带`j2eeType=Servlet`标识的`ObjectName`。所以在配置文件中配置的`ObjectName`有`j2eeType=Servlet`标识时，是不会被采集的。
+>
+> 2、注意：为了确保能正确获取到`tomcat`的`目录名称`，请确保`tomcat`的脚本`执行目录`为`{tomcatHome}/bin/`下，否则会无法正确获取到`tomcat`的`目录名称`
 
