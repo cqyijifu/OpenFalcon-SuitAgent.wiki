@@ -4,10 +4,9 @@
 
 ### QQ交流群：204322929
 
-### 下载地址：群文件共享
+### 下载地址：[https://github.com/cqyijifu/OpenFalcon-SuitAgent/releases](https://github.com/cqyijifu/OpenFalcon-SuitAgent/releases)
 
 ### SuitAgent地址：https://github.com/cqyijifu/OpenFalcon-SuitAgent
-
 
 
 
