@@ -23,7 +23,7 @@
   - `0`：Docker daemon 探测失败
   - `1`：Docker daemon 探测成功
 
-- availability-container
+- availability.container
 
   > 说明：在SuitAgent第一次运行Docker插件时，会将第一次检测到的容器名称保存到内存缓存中，在以后的每一次监控时，会上报内存缓存中的容器的可用性状态
 
