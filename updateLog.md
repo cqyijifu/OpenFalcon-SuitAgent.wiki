@@ -7,9 +7,9 @@
 - 版本：10.7
   - 新增JMX监控，采集时，日志输出当前采集，`未采集到的`和`已采集到的`指标详情
 
-    - 如当出现`指标采集超时`可能会有如下日志输出（`info.log`）：
-
     ```verilog
+    如当出现`指标采集超时`可能会有如下日志输出（info.log）：
+
     2017-01-04 13:45:15  [ DefaultQuartzScheduler_Worker-2:785394 ] - [ INFO ]  Variability(2017-01-04 13:45:00) ：FalconReportObject(endpoint=macTest-2017-01-04, metric=availability, timestamp=1483508700, step=30, value=-1, counterType=GAUGE, tags=service=tomcat,service.type=jmx,metrics.type=availability,agentSignName=apache-tomcat-7.0.54, objectName=null)
     2017-01-04 13:45:15  [ DefaultQuartzScheduler_Worker-2:785394 ] - [ WARN ]  当前未采集到的指标(19)：[【metrics：OpenFileDescriptorCount，alias：operatingSystem-OpenFileDescriptorCount】, 【metrics：ThreadCount，alias：threading-ThreadCount】, 【metrics：currentThreadCount，alias：threadPool-CurrentThreadCount】, 【metrics：sessionTimeout，alias：threadPool-SessionTimeout】, 【metrics：FreeSwapSpaceSize，alias：operatingSystem-FreeSwapSpaceSize】, 【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：currentThreadsBusy，alias：threadPool-CurrentThreadsBusy】, 【metrics：PeakThreadCount，alias：threading-PeakThreadCount】, 【metrics：keepAliveTimeout，alias：threadPool.keepAliveTimeout】, 【metrics：CurrentThreadCpuTime，alias：threading-CurrentThreadCpuTime】, 【metrics：CurrentThreadUserTime，alias：threading-CurrentThreadUserTime】, 【metrics：ProcessCpuTime，alias：operatingSystem-ProcessCpuTime】, 【metrics：maxThreads，alias：threadPool.MaxThreads】, 【metrics：maxConnections，alias：threadPool-MaxConnections】, 【metrics：maxKeepAliveRequests，alias：threadPool-MaxKeepAliveRequests】, 【metrics：FreePhysicalMemorySize，alias：operatingSystem-FreePhysicalMemorySize】, 【metrics：DaemonThreadCount，alias：threading-DaemonThreadCount】, 【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：connectionCount，alias：threadPool-ConnectionCount】]
     2017-01-04 13:45:15  [ DefaultQuartzScheduler_Worker-2:785395 ] - [ WARN ]  当前已采集到的指标(0)：[]
@@ -18,16 +18,14 @@
     2017-01-04 13:45:15  [ DefaultQuartzScheduler_Worker-2:785420 ] - [ INFO ]  push回执: HttpResult(status=200, result=success, responseTime=24)
     ```
 
-    - 如正常采集的情况下可能会有如下日志（`info.log`）：
+    ```verilog
+    如正常采集的情况下可能会有如下日志（info.log）：
 
-      ```verilog
-      2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800565 ] - [ INFO ]  Variability(2017-01-04 13:45:30) ：FalconReportObject(endpoint=macTest-2017-01-04, metric=availability, timestamp=1483508730, step=30, value=1, counterType=GAUGE, tags=service=tomcat,service.type=jmx,metrics.type=availability,agentSignName=apache-tomcat-7.0.54, objectName=null)
-      2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800567 ] - [ WARN ]  当前未采集到的指标(9)：[【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：maxConnections，alias：threadPool-MaxConnections】, 【metrics：connectionCount，alias：threadPool-ConnectionCount】, 【metrics：keepAliveTimeout，alias：threadPool.keepAliveTimeout】, 【metrics：maxThreads，alias：threadPool.MaxThreads】, 【metrics：currentThreadCount，alias：threadPool-CurrentThreadCount】, 【metrics：maxKeepAliveRequests，alias：threadPool-MaxKeepAliveRequests】, 【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：sessionTimeout，alias：threadPool-SessionTimeout】]
-      2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800568 ] - [ WARN ]  当前已采集到的指标(10)：[【metrics：currentThreadsBusy，alias：threadPool-CurrentThreadsBusy】, 【metrics：ProcessCpuTime，alias：operatingSystem-ProcessCpuTime】, 【metrics：PeakThreadCount，alias：threading-PeakThreadCount】, 【metrics：FreePhysicalMemorySize，alias：operatingSystem-FreePhysicalMemorySize】, 【metrics：DaemonThreadCount，alias：threading-DaemonThreadCount】, 【metrics：CurrentThreadCpuTime，alias：threading-CurrentThreadCpuTime】, 【metrics：ThreadCount，alias：threading-ThreadCount】, 【metrics：OpenFileDescriptorCount，alias：operatingSystem-OpenFileDescriptorCount】, 【metrics：CurrentThreadUserTime，alias：threading-CurrentThreadUserTime】, 【metrics：FreeSwapSpaceSize，alias：operatingSystem-FreeSwapSpaceSize】]
-      2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800617 ] - [ INFO ]  push回执: HttpResult(status=200, result=success, responseTime=44)
-      ```
-
-      ​
+    2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800565 ] - [ INFO ]  Variability(2017-01-04 13:45:30) ：FalconReportObject(endpoint=macTest-2017-01-04, metric=availability, timestamp=1483508730, step=30, value=1, counterType=GAUGE, tags=service=tomcat,service.type=jmx,metrics.type=availability,agentSignName=apache-tomcat-7.0.54, objectName=null)
+    2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800567 ] - [ WARN ]  当前未采集到的指标(9)：[【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：maxConnections，alias：threadPool-MaxConnections】, 【metrics：connectionCount，alias：threadPool-ConnectionCount】, 【metrics：keepAliveTimeout，alias：threadPool.keepAliveTimeout】, 【metrics：maxThreads，alias：threadPool.MaxThreads】, 【metrics：currentThreadCount，alias：threadPool-CurrentThreadCount】, 【metrics：maxKeepAliveRequests，alias：threadPool-MaxKeepAliveRequests】, 【metrics：soTimeout，alias：threadPool-SoTimeout】, 【metrics：sessionTimeout，alias：threadPool-SessionTimeout】]
+    2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800568 ] - [ WARN ]  当前已采集到的指标(10)：[【metrics：currentThreadsBusy，alias：threadPool-CurrentThreadsBusy】, 【metrics：ProcessCpuTime，alias：operatingSystem-ProcessCpuTime】, 【metrics：PeakThreadCount，alias：threading-PeakThreadCount】, 【metrics：FreePhysicalMemorySize，alias：operatingSystem-FreePhysicalMemorySize】, 【metrics：DaemonThreadCount，alias：threading-DaemonThreadCount】, 【metrics：CurrentThreadCpuTime，alias：threading-CurrentThreadCpuTime】, 【metrics：ThreadCount，alias：threading-ThreadCount】, 【metrics：OpenFileDescriptorCount，alias：operatingSystem-OpenFileDescriptorCount】, 【metrics：CurrentThreadUserTime，alias：threading-CurrentThreadUserTime】, 【metrics：FreeSwapSpaceSize，alias：operatingSystem-FreeSwapSpaceSize】]
+    2017-01-04 13:45:30  [ DefaultQuartzScheduler_Worker-1:800617 ] - [ INFO ]  push回执: HttpResult(status=200, result=success, responseTime=44)
+    ```
 
   - 修改JMX监控采集，当非为连接失败的不可用时（`availability`为`0`），继续上报已经采集到的监控指标（之前的方式是只要出现任何异常，都会中止此次采集，只上报一个不可用状态）
 
