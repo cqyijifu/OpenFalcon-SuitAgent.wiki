@@ -2,6 +2,13 @@
 
 ---
 
+2017年03月16日
+
+- 版本：11.5
+  - 添加：HTTP监控连接超时时间可配置，详见[Http说明](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_http)
+
+---
+
 2017年02月08日
 
 - 版本：11
