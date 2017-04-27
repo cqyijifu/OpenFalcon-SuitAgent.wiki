@@ -6,7 +6,7 @@
 
 ### 配置说明
 
-- 配置文件位置：conf/plugin/yijiNTPPlugin.properties
+- 配置文件位置：[conf/plugin/yijiNTPPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/yijiNTPPlugin.properties)
 
 - 配置项
 

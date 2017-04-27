@@ -6,7 +6,7 @@
 
 ### 配置说明
 
-- `conf/plugin/zookeeperPlugin.propertiess`
+- [conf/plugin/zookeeperPlugin.propertiess](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/zookeeperPlugin.properties)
   - 支持JMX的自定义属性监控，该配置文件已内置了一些自定义的监控属性，若想添加或修改，可参考配置文件内的说明。
   - step：采集周期，单位秒。【不支持动态配置生效】
   - `basePropertiesKey`：自定义监控配置的扫描key前缀。【支持动态配置生效】

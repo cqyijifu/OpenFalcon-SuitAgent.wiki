@@ -2,7 +2,7 @@
 
 ### 运行说明
 
-需要配置`conf/authorization.properties`配置中的Oracle连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
+需要配置[conf/authorization.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePlugin.properties)配置中的Oracle连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
 
 **注意：**因采集需要，请注意分配给插件的连接账号的权限。
 

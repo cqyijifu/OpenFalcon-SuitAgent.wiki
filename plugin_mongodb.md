@@ -6,7 +6,7 @@
 
 ### 配置说明
 
-- 配置文件位置：conf/plugin/mongoDBPlugin.properties
+- 配置文件位置：[conf/plugin/mongoDBPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/mongoDBPlugin.properties)
 - 配置项
   - step：采集周期，单位秒。【不支持动态配置生效】
 
@@ -15,4 +15,3 @@
 - `availability`：可用性
 - 上报`db.serverStatus()`结果中，一切为数值的状态。
 
- 

@@ -2,11 +2,11 @@
 
 ### 运行说明
 
-只要配置了`tcpPlugin.properties`中的探测地址配置，就会启动监控。
+只要配置了[tcpPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/tcpPlugin.properties)中的探测地址配置，就会启动监控。
 
 ### 配置说明
 
-- 配置文件位置：conf/plugin/tcpPlugin.properties
+- 配置文件位置：[conf/plugin/tcpPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/tcpPlugin.properties)
 
 - 配置项
 

@@ -6,7 +6,7 @@
 
 ### 配置说明
 
-- 配置文件位置：conf/plugin/cpuLoadAvgByCpuCoreNumPlugin.properties
+- 配置文件位置：[conf/plugin/cpuLoadAvgByCpuCoreNumPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/cpuLoadAvgByCpuCoreNumPlugin.properties)
 - 配置说明：
   - step：采集周期，单位秒。【不支持动态配置生效】
 

@@ -4,7 +4,7 @@
 
 该插件是用`SNMP V3`的协议进行交换机的监控采集。
 
-需要配置`conf/authorization.properties`配置中的`SNMP V3`连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
+需要配置[conf/authorization.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/authorization.properties)配置中的`SNMP V3`连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
 
 > SNMP V2 可以参考 [swcollector](https://github.com/gaochao1/swcollector)项目。
 
@@ -12,7 +12,7 @@
 
 该插件有二个关联的配置文件：
 
-- `conf/plugin/switchPlugin.properties`
+- [conf/plugin/switchPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/switchPlugin.properties)
   - `step`：采集周期，单位秒。【不支持动态配置生效】
   - `pluginActivateType`：插件的启动类型。有三个值可选：【不支持动态配置生效】
     - `DISABLED`：插件关闭
@@ -30,7 +30,7 @@
   - `if.HCOutMulticastPkts`
   - `if.getIfHCOutUcastPkts`
   - `if.OperStatus`
-- `conf/authorization.properties`
+- [conf/authorization.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/authorization.properties)
   - 连接`SNMP`服务配置信息的配置文件【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)】
 
     ```properties
