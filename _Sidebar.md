@@ -29,4 +29,5 @@
   - [Zookeeper](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_zookeeper)
   - [Mongodb](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_mongodb)
   - [CpuLoadAvgByCpuCoreNum](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_loadAvg)
+  - [kafka](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/plugin_kafka)
 
