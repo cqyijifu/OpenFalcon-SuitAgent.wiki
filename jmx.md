@@ -39,7 +39,7 @@
 ### JMX监控的属性，由以下三部分组成
 
 - SuitAgent内置的JMX监控属性（每个监控的Java应用都会有的监控属性）
-
+   - GC信息：metrics为`GC-`开头的监控指标属性
    - `HeapMemoryUsedRatio` - 堆内存使用比例
    - `HeapMemoryCommitted` - 堆内存已提交的大小
    - `NonHeapMemoryCommitted` - 非堆内存已提交的大小
@@ -56,7 +56,6 @@
      - `MetaspaceMemoryUsedRatio`：元空间内存使用率。当未设置max时，它的上报值为`-1`。
      - `MetaspaceMemoryMax`：元空间内存的最大值。当未设置max时，将不会上报此值。
      - `MetaspaceMemoryFree`：元空间内存的剩余空间。当未设置max时，将不会上报此值。
-
 - JMX 公共的监控属性自定义配置（每个监控的Java应用都会有的监控属性）
    - 定义于`conf/jmx/common.properties`文件，[详情](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/jmx/common.properties)。【不支持动态配置生效】
 - 自定义的监控属性（只生效于特定的插件）
