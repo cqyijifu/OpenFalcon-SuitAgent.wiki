@@ -4,9 +4,9 @@
 
 ### 运行说明
 
-无需配置地址，自动探测本机的`Docker`服务：若发现有命令`/usr/bin/docker`存在，就会启动`Docker`监控插件。并自动连接本机的`cAdvisor`服务或启动内置的`cAdvisor`服务(若本机无`cAdvisor`服务)。
+无需配置地址，自动探测本机的`Docker`服务（确保`SuitAgent`运行用户能够指定`docker ps`命令）：若发现有命令`/usr/bin/docker`存在，就会启动`Docker`监控插件。并自动连接本机的`cAdvisor`服务或启动内置的`cAdvisor`服务(若本机无`cAdvisor`服务)。
 
-注意：若出现采集异常，可能是`cAdvisor`版本不一样，导致数据采集的标准不同导致，尝试用使用内置的`cAdvisor`。
+> 注意：若出现采集异常，可能是`cAdvisor`版本不一样，导致数据采集的标准不同导致，尝试用使用内置的`cAdvisor`。
 
 
 
